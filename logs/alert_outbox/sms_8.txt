@@ -1,0 +1,3 @@
+TO: authority-device
+
+Vehicle KA86CD5216 detected at 80.6 km/h (limit 60.0) at camera 1.

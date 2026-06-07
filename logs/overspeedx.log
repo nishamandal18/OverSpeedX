@@ -1,0 +1,39 @@
+2026-05-26 17:48:22,797 | INFO | pipeline | Session 1 started
+2026-05-26 17:48:22,800 | INFO | pipeline | Session 2 started
+2026-05-26 17:48:31,174 | INFO | alerts | Email alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/email_1.txt
+2026-05-26 17:48:31,177 | INFO | alerts | SMS alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/sms_2.txt
+2026-05-26 17:49:15,966 | INFO | pipeline | Session 3 started
+2026-05-26 17:49:23,087 | INFO | alerts | Email alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/email_3.txt
+2026-05-26 17:49:23,092 | INFO | alerts | SMS alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/sms_4.txt
+2026-05-26 17:49:35,438 | INFO | pipeline | Session 4 started
+2026-05-26 17:49:46,930 | INFO | alerts | Email alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/email_5.txt
+2026-05-26 17:49:46,939 | INFO | alerts | SMS alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/sms_6.txt
+2026-05-26 17:49:58,956 | INFO | alerts | Email alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/email_7.txt
+2026-05-26 17:49:58,976 | INFO | alerts | SMS alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/sms_8.txt
+2026-05-26 17:50:58,998 | INFO | alerts | Email alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/email_9.txt
+2026-05-26 17:50:59,001 | INFO | alerts | SMS alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/sms_10.txt
+2026-05-26 17:51:16,660 | INFO | alerts | Email alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/email_11.txt
+2026-05-26 17:51:16,664 | INFO | alerts | SMS alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/sms_12.txt
+2026-05-26 21:00:01,232 | INFO | pipeline | Session 5 started
+2026-05-26 21:03:00,563 | INFO | pipeline | Session 6 started
+2026-05-26 21:03:13,782 | INFO | pipeline | Session 7 started
+2026-05-26 21:05:10,286 | INFO | alerts | Email alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/email_19.txt
+2026-05-26 21:05:10,302 | INFO | alerts | SMS alert written locally to /Users/pankajmandal/Desktop/overspeed_detection 2/logs/alert_outbox/sms_20.txt
+2026-05-27 09:04:26,238 | INFO | pipeline | Session 8 started
+2026-05-27 09:04:26,623 | INFO | pipeline | Session 9 started
+2026-05-27 09:04:26,845 | INFO | pipeline | Session 10 started
+2026-05-27 09:04:27,671 | INFO | pipeline | Session 11 started
+2026-05-27 09:04:28,304 | INFO | pipeline | Session 12 started
+2026-05-27 09:04:28,316 | INFO | pipeline | Session 13 started
+2026-05-27 09:04:28,441 | INFO | pipeline | Session 14 started
+2026-05-27 09:04:31,146 | INFO | pipeline | Session 15 started
+2026-05-27 09:04:31,789 | INFO | pipeline | Session 16 started
+2026-05-27 09:04:43,894 | INFO | alerts | Email alert written locally to /Users/pankajmandal/Desktop/Sem VI/Mini project/phase2/overspeed_detection 2/logs/alert_outbox/email_21.txt
+2026-05-27 09:04:43,905 | INFO | alerts | SMS alert written locally to /Users/pankajmandal/Desktop/Sem VI/Mini project/phase2/overspeed_detection 2/logs/alert_outbox/sms_22.txt
+2026-05-27 09:17:02,544 | INFO | pipeline | Session 17 started
+2026-05-27 09:17:02,549 | INFO | pipeline | Session 18 started
+2026-05-27 09:17:13,921 | INFO | alerts | Email alert written locally to /Users/pankajmandal/Desktop/Sem VI/Mini project/phase2/overspeed_detection 2/logs/alert_outbox/email_23.txt
+2026-05-27 09:17:13,924 | INFO | alerts | SMS alert written locally to /Users/pankajmandal/Desktop/Sem VI/Mini project/phase2/overspeed_detection 2/logs/alert_outbox/sms_24.txt
+2026-05-27 12:06:03,059 | INFO | pipeline | Session 19 started
+2026-05-27 12:06:08,024 | INFO | alerts | Email alert written locally to /Users/pankajmandal/Desktop/Sem VI/Mini project/phase2/overspeed_detection 2/logs/alert_outbox/email_25.txt
+2026-05-27 12:06:08,026 | INFO | alerts | SMS alert written locally to /Users/pankajmandal/Desktop/Sem VI/Mini project/phase2/overspeed_detection 2/logs/alert_outbox/sms_26.txt

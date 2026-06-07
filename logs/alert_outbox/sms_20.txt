@@ -1,0 +1,3 @@
+TO: authority-device
+
+Vehicle TN57RS9632 detected at 76.0 km/h (limit 60.0) at camera 1.

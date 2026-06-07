@@ -1,0 +1,4 @@
+TO: traffic-authority@local
+SUBJECT: OverSpeedX violation detected: MH10CD8929
+
+Vehicle MH10CD8929 detected at 63.5 km/h (limit 60.0) at camera 1.
