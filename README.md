@@ -1,6 +1,6 @@
-# OverSpeedX Industry MVP
+# OverSpeedX
 
-A local full-stack traffic overspeed detection MVP with:
+A local full-stack traffic overspeed detection with:
 - A real-website style landing page that splits into **two separate portals**
   (Traffic Authority and Vehicle Owner) with a top navigation bar
 - Dark "command center" theme (black + gold) with smooth reveal animations
@@ -17,5 +17,4 @@ A local full-stack traffic overspeed detection MVP with:
 - FastAPI websocket backend for event streaming
 - System health page, event log, and alert outbox (dashboard/email/sms)
 
-## Start quickly
-See `RUN_FIRST.md`.
+
